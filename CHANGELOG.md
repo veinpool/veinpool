@@ -1,5 +1,13 @@
 # Changelog — veinpool.fr
 
+## 6 December 2026 — Nember and Quantum Bitcoin PPLNS, Epic payouts, partner kit
+
+- **Nember (NEMB)** pool: PPLNS `3541` (1 % fee, min payout 1 NEMB) next to SOLO direct `3540`. EmberPow on NVIDIA with nember-miner (0 % dev fee). 450+ blocks found; the PPLNS pool runs about half of the Nember network.
+- **Quantum Bitcoin (QBTC)** PPLNS pool on `3481` (1 % fee, min payout 1 QBTC) next to SOLO direct `3480`.
+- **Epic Cash**: the three algorithm cards (ProgPow, RandomX, Cuckoo) were redesigned and the home carousel shows whose turn it is. Payout sends now stay open 72 h for your wallet to sign over Epicbox (was a few hours), and unanswered sends are merged into one.
+- **NEB**: 89 blocks found (PPLNS + SOLO) on `3970` / `3972`.
+- **Partner kit**: logo (SVG, PNG) and a machine-readable pool list at https://veinpool.fr/assets/partners/kit/ for miner software and pool lists.
+
 ## 18 November 2026 — Pearl (PRL), pool leaderboard, Epic payouts
 
 - **Pearl (PRL)** opens for GPUs: PPLNS `3740` at **0.5 %** fee, SOLO `3742` at **0 %**, TLS on `13740` / `13742`. PearlHash (proof of useful work: matrix multiplications), SRBMiner `--algorithm pearlhash`. Our own official Pearl node (v1.5.7); every share is checked with Pearl's own proof library, each miner gets its own block template, and the block's zero-knowledge proof is built on our server (~8 s).

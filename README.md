@@ -38,6 +38,8 @@
 <p align="center"><a href="https://veinpool.fr/en"><img src="assets/site-seismograph.jpg" alt="Block seismograph: the last hours of the whole pool, one tremor per quarter hour, every coin in its colour" width="92%"></a></p>
 
 
+> 🔥 **Busiest pools right now** (6 Dec): **Nember** PPLNS `3541` / SOLO `3540` (450+ blocks, about half the network), **NEB** `3970` / `3972`, **Epic Cash** `3150` (ProgPow + RandomX), `3154` (Cuckatoo31), SOLO `3152`. New: Quantum Bitcoin PPLNS `3481`. → [changelog](CHANGELOG.md)
+
 > 🧑‍🤝‍🧑 **New — Squads on PPLNS + SOLO coins** (31 Oct): mine solo as a team, share only the blocks your squad finds, by merit. Open squad for everyone: `VEIN-RZP3` (put `RZP3-` in front of your rig name). → [squads](https://veinpool.fr/en/escouades)
 
 > ⛏️ **51 coins to mine** (31 Oct): GPU, CPU and ASIC, PPLNS or SOLO, every one on its own full node. Newest: **GSP Coin** (GhostRider CPU), **GoByte**, **Feathercoin** and **Phoenixcoin** (NeoScrypt), **Vertcoin** (Verthash), **Zero** (Equihash 192,7) and **Groestlcoin** (Groestl). → [all pools](https://veinpool.fr/en/pools)
