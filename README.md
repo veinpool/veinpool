@@ -40,6 +40,8 @@
 
 > 🔥 **Busiest pools right now** (6 Dec): **Nember** PPLNS `3541` / SOLO `3540` (450+ blocks, about half the network), **NEB** `3970` / `3972`, **Epic Cash** `3150` (ProgPow + RandomX), `3154` (Cuckatoo31), SOLO `3152`. New: Quantum Bitcoin PPLNS `3481`. → [changelog](CHANGELOG.md)
 
+> 🍀 **New — Luckycoin (LKY)** (14 Dec): Scrypt, PPLNS `4200` / `4201` (ASIC) and SOLO `4202` / `4203` (ASIC), 1 % fee, one block a minute. First coin on our new node server, with more Scrypt, Equihash, Kaspa and Ergo coins on the way. → [lky](https://veinpool.fr/en/coin/lky)
+
 > 🧑‍🤝‍🧑 **New — Squads on PPLNS + SOLO coins** (31 Oct): mine solo as a team, share only the blocks your squad finds, by merit. Open squad for everyone: `VEIN-RZP3` (put `RZP3-` in front of your rig name). → [squads](https://veinpool.fr/en/escouades)
 
 > ⛏️ **51 coins to mine** (31 Oct): GPU, CPU and ASIC, PPLNS or SOLO, every one on its own full node. Newest: **GSP Coin** (GhostRider CPU), **GoByte**, **Feathercoin** and **Phoenixcoin** (NeoScrypt), **Vertcoin** (Verthash), **Zero** (Equihash 192,7) and **Groestlcoin** (Groestl). → [all pools](https://veinpool.fr/en/pools)
@@ -159,13 +161,14 @@ Every coin runs on its own full node. *SOLO direct*: the block template pays you
 | [Zephyr](https://veinpool.fr/en/coin/zeph) · ZEPH | RandomX | PPLNS · SOLO |
 | [Zycord](https://veinpool.fr/en/coin/zcd) · ZCD | RandomX v2 | SOLO direct |
 
-**ASIC** · 4 coins
+**ASIC** · 5 coins
 
 | Coin | Algo | Mode |
 |---|---|---|
 | [Bitcoin](https://veinpool.fr/en/coin/btc) · BTC | SHA-256 | SOLO |
 | [Bitcoin Cash](https://veinpool.fr/en/coin/bch) · BCH | SHA-256 | SOLO |
 | [Dogecoin](https://veinpool.fr/en/coin/doge) · DOGE | Scrypt | SOLO |
+| [Luckycoin](https://veinpool.fr/en/coin/lky) · LKY | Scrypt | PPLNS · SOLO |
 | [Litecoin](https://veinpool.fr/en/coin/ltc) · LTC | Scrypt | SOLO |
 
 <table>
