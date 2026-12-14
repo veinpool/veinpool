@@ -1,5 +1,12 @@
 # Changelog — veinpool.fr
 
+## 14 December 2026 — Luckycoin (LKY), new node server
+
+- **Luckycoin (LKY)** pool for Scrypt ASICs and small Scrypt rigs: PPLNS `4200` (small rigs) / `4201` (ASIC), SOLO `4202` / `4203` (ASIC), TLS on `14200`–`14203`. 1 % fee, minimum payout 1 LKY, one block a minute (1.375 LKY). LKY only: no merged LTC / DOGE.
+- **New node server**: a dedicated machine now runs the full nodes of the next coins (Luckycoin first; Pepecoin, Bellscoin, Dingocoin, BitcoinZ, DigiByte, Kaspa and Ergo are syncing). Stratum stays on `veinpool.fr`; each coin opens once its node is in sync and a real share has been tested end to end.
+- **TBMiner 2.50** for Epic Cash ProgPow, with the worker set through `--worker-name` like the official launch script.
+- **NEB**: node 1.2.0 (mandatory before block 41940) and suprminer 1.9.93, the build made for the 9 December fork; the other NEB miners are marked as not updated for that fork.
+
 ## 6 December 2026 — Nember and Quantum Bitcoin PPLNS, Epic payouts, partner kit
 
 - **Nember (NEMB)** pool: PPLNS `3541` (1 % fee, min payout 1 NEMB) next to SOLO direct `3540`. EmberPow on NVIDIA with nember-miner (0 % dev fee). 450+ blocks found; the PPLNS pool runs about half of the Nember network.
