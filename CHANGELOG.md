@@ -1,8 +1,9 @@
 # Changelog — veinpool.fr
 
-## 14 December 2026 — Luckycoin (LKY), new node server
+## 14 December 2026 — Luckycoin, Pepecoin, Dingocoin, new node server
 
 - **Luckycoin (LKY)** pool for Scrypt ASICs and small Scrypt rigs: PPLNS `4200` (small rigs) / `4201` (ASIC), SOLO `4202` / `4203` (ASIC), TLS on `14200`–`14203`. 1 % fee, minimum payout 1 LKY, one block a minute (1.375 LKY). LKY only: no merged LTC / DOGE.
+- **Pepecoin (PEP)** and **Dingocoin (DINGO)** for Scrypt ASICs and small Scrypt rigs, same layout: PEP PPLNS `4210` / `4211` (ASIC), SOLO `4212` / `4213`; DINGO PPLNS `4220` / `4221` (ASIC), SOLO `4222` / `4223`; TLS on port + 10000. 1 % fee, one block a minute, 10,000 coins per block, minimum payout 1,000. Mined on their own (no merged LTC / DOGE).
 - **New node server**: a dedicated machine now runs the full nodes of the next coins (Luckycoin first; Pepecoin, Bellscoin, Dingocoin, BitcoinZ, DigiByte, Kaspa and Ergo are syncing). Stratum stays on `veinpool.fr`; each coin opens once its node is in sync and a real share has been tested end to end.
 - **TBMiner 2.50** for Epic Cash ProgPow, with the worker set through `--worker-name` like the official launch script.
 - **NEB**: node 1.2.0 (mandatory before block 41940) and suprminer 1.9.93, the build made for the 9 December fork; the other NEB miners are marked as not updated for that fork.
