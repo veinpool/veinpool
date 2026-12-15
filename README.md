@@ -40,6 +40,8 @@
 
 > 🔥 **Busiest pools right now** (6 Dec): **Nember** PPLNS `3541` / SOLO `3540` (450+ blocks, about half the network), **NEB** `3970` / `3972`, **Epic Cash** `3150` (ProgPow + RandomX), `3154` (Cuckatoo31), SOLO `3152`. New: Quantum Bitcoin PPLNS `3481`. → [changelog](CHANGELOG.md)
 
+> ⚡ **New — LitecoinZ (LTZ)** (15 Dec): Equihash 144,5 GPU pool, PPLNS `4260` / `4261` (big rigs) and SOLO `4262` / `4263`, 1 % fee, 25 LTZ per block, very few other pools. miniZ `--par=144,5 --pers=ZcashPoW`. → [ltz](https://veinpool.fr/en/coin/ltz)
+
 > 🍀 **New — Luckycoin (LKY), Pepecoin (PEP), Dingocoin (DINGO)** (14 Dec): Scrypt ASIC pools on ports `4200`-`4223`. Luckycoin: Scrypt, PPLNS `4200` / `4201` (ASIC) and SOLO `4202` / `4203` (ASIC), 1 % fee, one block a minute. First coin on our new node server, with more Scrypt, Equihash, Kaspa and Ergo coins on the way. → [lky](https://veinpool.fr/en/coin/lky)
 
 > 🧑‍🤝‍🧑 **New — Squads on PPLNS + SOLO coins** (31 Oct): mine solo as a team, share only the blocks your squad finds, by merit. Open squad for everyone: `VEIN-RZP3` (put `RZP3-` in front of your rig name). → [squads](https://veinpool.fr/en/escouades)
@@ -122,6 +124,7 @@ Every coin runs on its own full node. *SOLO direct*: the block template pays you
 | [Ryo](https://veinpool.fr/en/coin/ryo) · RYO | CryptoNight-GPU | PPLNS · SOLO |
 | [Satoxcoin](https://veinpool.fr/en/coin/satox) · SATOX | KawPow | PPLNS · SOLO · Squad |
 | [Vertcoin](https://veinpool.fr/en/coin/vtc) · VTC | Verthash | PPLNS |
+| [LitecoinZ](https://veinpool.fr/en/coin/ltz) · LTZ | Equihash 144,5 | PPLNS · SOLO |
 | [Ycash](https://veinpool.fr/en/coin/yec) · YEC | Equihash 192,7 | PPLNS · SOLO |
 | [Zero](https://veinpool.fr/en/coin/zer) · ZER | Equihash 192,7 | PPLNS · SOLO · Squad |
 
