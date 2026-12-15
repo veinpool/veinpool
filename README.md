@@ -40,6 +40,8 @@
 
 > 🔥 **Busiest pools right now** (6 Dec): **Nember** PPLNS `3541` / SOLO `3540` (450+ blocks, about half the network), **NEB** `3970` / `3972`, **Epic Cash** `3150` (ProgPow + RandomX), `3154` (Cuckatoo31), SOLO `3152`. New: Quantum Bitcoin PPLNS `3481`. → [changelog](CHANGELOG.md)
 
+> 🔔 **New — Bellscoin (BELLS)** (15 Dec): Scrypt ASIC pool, PPLNS `4280` / `4281` (ASIC) and SOLO `4282` / `4283` (ASIC), 1 % fee, 2 BELLS per block every minute, BELLS only (no merged LTC / DOGE). → [bells](https://veinpool.fr/en/coin/bells)
+
 > ⚡ **New — FewBit (FBIT)** (15 Dec): GhostRider CPU pool, PPLNS `4250` / `4251` (servers) and SOLO `4252` / `4253`, 1 % fee, a block every 2 min on a tiny network. SRBMiner `--algorithm ghostrider`. → [fbit](https://veinpool.fr/en/coin/fbit)
 
 > ⚡ **New — BitcoinZ (BTCZ)** (15 Dec): Equihash 144,5 GPU pool, PPLNS `4270` / `4271` and SOLO `4272` / `4273`, 2,500 BTCZ per block. miniZ `--par=144,5 --pers=BitcoinZ`. → [btcz](https://veinpool.fr/en/coin/btcz)
@@ -180,6 +182,7 @@ Every coin runs on its own full node. *SOLO direct*: the block template pays you
 | [Luckycoin](https://veinpool.fr/en/coin/lky) · LKY | Scrypt | PPLNS · SOLO |
 | [Pepecoin](https://veinpool.fr/en/coin/pep) · PEP | Scrypt | PPLNS · SOLO |
 | [Dingocoin](https://veinpool.fr/en/coin/dingo) · DINGO | Scrypt | PPLNS · SOLO |
+| [Bellscoin](https://veinpool.fr/en/coin/bells) · BELLS | Scrypt | PPLNS · SOLO |
 | [Litecoin](https://veinpool.fr/en/coin/ltc) · LTC | Scrypt | SOLO |
 
 <table>
