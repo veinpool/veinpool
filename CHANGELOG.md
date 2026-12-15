@@ -1,6 +1,8 @@
 # Changelog — veinpool.fr
 
-## 15 December 2026 — LitecoinZ, BitcoinZ, FewBit, DigiByte
+## 15 December 2026 — LitecoinZ, BitcoinZ, FewBit, DigiByte, Gemlink
+
+- **Gemlink (GLINK)**, Equihash 144,5 (personalization `sngemPoW`) for GPUs: PPLNS `4230` / `4231` (big rigs), SOLO `4232` / `4233`, TLS on port + 10000. 1 % fee, payouts from 5 GLINK; masternode and project payments are built by the node.
 
 - **DigiByte (DGB)**, two algos on one full node: Scrypt PPLNS `4290` / `4291` (ASIC), SOLO `4292` / `4293` (ASIC); SHA-256 PPLNS `4300` / `4301` (ASIC), SOLO `4302` / `4303` (ASIC). TLS on port + 10000, 1 % fee, payouts from 50 DGB.
 
