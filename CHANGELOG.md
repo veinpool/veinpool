@@ -1,7 +1,8 @@
 # Changelog — veinpool.fr
 
-## 15 December 2026 — LitecoinZ
+## 15 December 2026 — LitecoinZ, BitcoinZ
 
+- **BitcoinZ (BTCZ)**, Equihash 144,5 (personalization `BitcoinZ`) for GPUs: PPLNS `4270` / `4271` (big rigs), SOLO `4272` / `4273`, TLS on port + 10000. 1 % fee, 2,500 BTCZ to the miner per block (funding streams paid by the node), minimum payout 50 BTCZ.
 - **LitecoinZ (LTZ)**, Equihash 144,5 (personalization `ZcashPoW`) for NVIDIA / AMD GPUs: PPLNS `4260` / `4261` (big rigs), SOLO `4262` / `4263`, TLS on port + 10000. 1 % fee, 25 LTZ per block every ~2.5 min, no founders reward, minimum payout 1 LTZ. Runs on the new node server. Miners: miniZ, lolMiner, GMiner.
 
 ## 14 December 2026 — Luckycoin, Pepecoin, Dingocoin, new node server
