@@ -1,6 +1,8 @@
 # Changelog — veinpool.fr
 
-## 15 December 2026 — LitecoinZ, BitcoinZ, FewBit, Bellscoin
+## 15 December 2026 — LitecoinZ, BitcoinZ, FewBit, DigiByte
+
+- **DigiByte (DGB)**, two algos on one full node: Scrypt PPLNS `4290` / `4291` (ASIC), SOLO `4292` / `4293` (ASIC); SHA-256 PPLNS `4300` / `4301` (ASIC), SOLO `4302` / `4303` (ASIC). TLS on port + 10000, 1 % fee, payouts from 50 DGB.
 
 - **Bellscoin (BELLS)** — closed the same day (no miners; disk space reused for more coins).
   Was:, Scrypt for ASICs: PPLNS `4280` / `4281` (ASIC), SOLO `4282` / `4283` (ASIC), TLS on port + 10000. 1 % fee, 2 BELLS per block every minute, BELLS mined alone (no merged mining), 240 confirmations, minimum payout 10 BELLS.
