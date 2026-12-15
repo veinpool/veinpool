@@ -1,5 +1,9 @@
 # Changelog — veinpool.fr
 
+## 15 December 2026 — LitecoinZ
+
+- **LitecoinZ (LTZ)**, Equihash 144,5 (personalization `ZcashPoW`) for NVIDIA / AMD GPUs: PPLNS `4260` / `4261` (big rigs), SOLO `4262` / `4263`, TLS on port + 10000. 1 % fee, 25 LTZ per block every ~2.5 min, no founders reward, minimum payout 1 LTZ. Runs on the new node server. Miners: miniZ, lolMiner, GMiner.
+
 ## 14 December 2026 — Luckycoin, Pepecoin, Dingocoin, new node server
 
 - **Luckycoin (LKY)** pool for Scrypt ASICs and small Scrypt rigs: PPLNS `4200` (small rigs) / `4201` (ASIC), SOLO `4202` / `4203` (ASIC), TLS on `14200`–`14203`. 1 % fee, minimum payout 1 LKY, one block a minute (1.375 LKY). LKY only: no merged LTC / DOGE.
