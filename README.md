@@ -41,6 +41,7 @@
 > 🔥 **Busiest pools right now** (6 Dec): **Nember** PPLNS `3541` / SOLO `3540` (450+ blocks, about half the network), **NEB** `3970` / `3972`, **Epic Cash** `3150` (ProgPow + RandomX), `3154` (Cuckatoo31), SOLO `3152`. New: Quantum Bitcoin PPLNS `3481`. → [changelog](CHANGELOG.md)
 
 
+> 🔗 **New — Gemlink (GLINK)** (15 Dec): Equihash 144,5 (`sngemPoW`) GPU pool, PPLNS `4230` / `4231` (big rigs) and SOLO `4232` / `4233`, 1 % fee, a block every minute on a very small network.
 > 🔷 **New — DigiByte (DGB)** (15 Dec): Scrypt ASIC pool `4290` / `4291` (ASIC), SOLO `4292` / `4293`, and SHA-256 pool for Bitaxe and ASICs `4300` / `4301`, SOLO `4302` / `4303`. 1 % fee, ~242 DGB per block.
 > ⚡ **New — FewBit (FBIT)** (15 Dec): GhostRider CPU pool, PPLNS `4250` / `4251` (servers) and SOLO `4252` / `4253`, 1 % fee, a block every 2 min on a tiny network. SRBMiner `--algorithm ghostrider`. → [fbit](https://veinpool.fr/en/coin/fbit)
 
@@ -158,6 +159,7 @@ Every coin runs on its own full node. *SOLO direct*: the block template pays you
 | [Rincoin](https://veinpool.fr/en/coin/rin) · RIN | RinHash | PPLNS · SOLO |
 | [FortuneBlock](https://veinpool.fr/en/coin/fbx) · FBX | Mike | PPLNS · SOLO |
 | [FewBit](https://veinpool.fr/en/coin/fbit) · FBIT | GhostRider | PPLNS · SOLO |
+| [Gemlink](https://veinpool.fr/en/coin/glink) · GLINK | Equihash 144,5 | PPLNS · SOLO |
 | [DigiByte](https://veinpool.fr/en/coin/dgb) · DGB | Scrypt | PPLNS · SOLO |
 | [DigiByte SHA-256](https://veinpool.fr/en/coin/dgbsha) · DGB | SHA-256 | PPLNS · SOLO |
 | [GSP Coin](https://veinpool.fr/en/coin/gspc) · GSPC | GhostRider | PPLNS · SOLO · Squad |
