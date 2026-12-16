@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://veinpool.fr/en"><img src="assets/banner.jpg" alt="VeinPool — 52 coins, PPLNS, SOLO and Squads, +5% small-miner bonus, own full nodes, EU" width="100%"></a>
+  <a href="https://veinpool.fr/en"><img src="assets/banner.jpg" alt="VeinPool — 67 coins, PPLNS, SOLO and Squads, +5% small-miner bonus, own full nodes, EU" width="100%"></a>
 </p>
 
 <p align="center">
@@ -53,9 +53,9 @@
 
 > 🧑‍🤝‍🧑 **New — Squads on PPLNS + SOLO coins** (31 Oct): mine solo as a team, share only the blocks your squad finds, by merit. Open squad for everyone: `VEIN-RZP3` (put `RZP3-` in front of your rig name). → [squads](https://veinpool.fr/en/escouades)
 
-> ⛏️ **51 coins to mine** (31 Oct): GPU, CPU and ASIC, PPLNS or SOLO, every one on its own full node. Newest: **GSP Coin** (GhostRider CPU), **GoByte**, **Feathercoin** and **Phoenixcoin** (NeoScrypt), **Vertcoin** (Verthash), **Zero** (Equihash 192,7) and **Groestlcoin** (Groestl). → [all pools](https://veinpool.fr/en/pools)
+> ⛏️ **67 coins to mine** (16 Dec): GPU, CPU and ASIC, PPLNS or SOLO, every one on its own full node. Newest: **SealNet** (KawPow GPU, ports `4310`-`4313`), **TecnoCoin** (RandomX CPU, `4320`-`4323`), **CAMO** (RandomX CPU, `3990`-`3992`). → [all pools](https://veinpool.fr/en/pools)
 >
-> 🧑‍🤝‍🧑 **New — Squads (beta).** A third mode between PPLNS and SOLO: a small closed group mines solo together and shares **only the blocks the group finds**, by merit (window of 2 network difficulties). No account: add the squad code to your rig name (`7KQ2-rig1`) and use the squad port — Satoxcoin `3143`, Feelcoin `3293`, Phicoin `3573`. Every block gets a public split statement with its SHA-256 fingerprint. → [create or join a squad](https://veinpool.fr/en/escouades)
+> 🧑‍🤝‍🧑 **New — Squads (beta).** A third mode between PPLNS and SOLO: a small closed group mines solo together and shares **only the blocks the group finds**, by merit (window of 2 network difficulties). No account: add the squad code to your rig name (`7KQ2-rig1`) and use the squad port — Satoxcoin `3143`, Phicoin `3573`. Every block gets a public split statement with its SHA-256 fingerprint. → [create or join a squad](https://veinpool.fr/en/escouades)
 
 <p align="center"><a href="https://veinpool.fr/en/pools"><img src="assets/40-coins.jpg" alt="50+ coins on VeinPool: GPU, CPU and ASIC" width="92%"></a></p>
 
@@ -104,89 +104,94 @@ Full technical notes: **[CHANGELOG.md](CHANGELOG.md)**
 
 <p align="center"><a href="https://veinpool.fr/en/coin/btc"><img src="assets/site-btc.jpg" width="49%" alt="Bitcoin SOLO lottery page: live BTC price, network stats and odds for a Bitaxe"></a> <a href="https://veinpool.fr/en/materiel"><img src="assets/site-hardware.jpg" width="49%" alt="Best mining hardware, ranked live by net earnings"></a></p>
 
-**51 coins (GPU · CPU · ASIC) · 90,000+ blocks found all-time** (23 Nov 2026) — 🎬 [Bitcoin solo lottery video](https://youtu.be/1s79oCt-czA) · [live stats](https://veinpool.fr/en/pools)
+**67 coins (GPU · CPU · ASIC)** (16 Dec 2026) · live stats: https://veinpool.fr/en/pools
 
 ### Coins
 
 Every coin runs on its own full node. *SOLO direct*: the block template pays your own address, the pool never holds the coins.
-**GPU** · 21 coins
+**GPU** · 26 coins
 
 | Coin | Algo | Mode |
 |---|---|---|
-| [Beam](https://veinpool.fr/en/coin/beam) · BEAM | BeamHash III | PPLNS · SOLO |
+| [Aurora Borealis](https://veinpool.fr/en/coin/abrs) · ABRS | KawPow | PPLNS · SOLO |
+| [BitcoinZ](https://veinpool.fr/en/coin/btcz) · BTCZ | Equihash 144,5 | PPLNS · SOLO |
 | [CapStash](https://veinpool.fr/en/coin/cap) · CAP | WhirlpoolX2 | PPLNS · SOLO |
 | [Epic Cash](https://veinpool.fr/en/coin/epic) · EPIC | ProgPow | PPLNS · SOLO |
 | [Firo](https://veinpool.fr/en/coin/firo) · FIRO | FiroPoW | PPLNS · SOLO |
+| [Gemlink](https://veinpool.fr/en/coin/glink) · GLINK | Equihash 144,5 | PPLNS · SOLO |
 | [Grin](https://veinpool.fr/en/coin/grin) · GRIN | Cuckatoo32 | PPLNS · SOLO |
 | [Karlsen](https://veinpool.fr/en/coin/kls) · KLS | KarlsenHashV2 | PPLNS · SOLO |
 | [Kerrigan](https://veinpool.fr/en/coin/krgneq) · KRGN | Equihash 192,7 | PPLNS · SOLO |
+| [LitecoinZ](https://veinpool.fr/en/coin/ltz) · LTZ | Equihash 144,5 | PPLNS · SOLO |
+| [Monacoin](https://veinpool.fr/en/coin/mona) · MONA | Lyra2REv2 | PPLNS · SOLO |
+| [Nember](https://veinpool.fr/en/coin/nemb) · NEMB | EmberPow | PPLNS · SOLO |
 | [Neoxa](https://veinpool.fr/en/coin/neox) · NEOX | KawPow | PPLNS · SOLO |
 | [Neurai](https://veinpool.fr/en/coin/xna) · XNA | KawPow | PPLNS · SOLO |
 | [Neural Engine Byte](https://veinpool.fr/en/coin/neb) · NEB | NebHash v2 | PPLNS · SOLO |
 | [Nexa](https://veinpool.fr/en/coin/nexa) · NEXA | NexaPow | PPLNS · SOLO |
+| [Pearl](https://veinpool.fr/en/coin/prl) · PRL | PearlHash | PPLNS · SOLO |
 | [Phicoin](https://veinpool.fr/en/coin/phi) · PHI | PhiHash | PPLNS · SOLO · Squad |
+| [Quantum Bitcoin](https://veinpool.fr/en/coin/qbtc) · QBTC | SHA-256 (QBTC) | PPLNS · SOLO |
 | [Quantus](https://veinpool.fr/en/coin/qtc) · QTC | QPoW | PPLNS · SOLO |
 | [Qubitcoin](https://veinpool.fr/en/coin/qubit) · QTC | Qhash | PPLNS · SOLO |
 | [Ravencoin](https://veinpool.fr/en/coin/rvn) · RVN | KawPow | PPLNS · SOLO |
-| [Ryo](https://veinpool.fr/en/coin/ryo) · RYO | CryptoNight-GPU | PPLNS · SOLO |
 | [Satoxcoin](https://veinpool.fr/en/coin/satox) · SATOX | KawPow | PPLNS · SOLO · Squad |
-| [Vertcoin](https://veinpool.fr/en/coin/vtc) · VTC | Verthash | PPLNS |
-| [BitcoinZ](https://veinpool.fr/en/coin/btcz) · BTCZ | Equihash 144,5 | PPLNS · SOLO |
-| [LitecoinZ](https://veinpool.fr/en/coin/ltz) · LTZ | Equihash 144,5 | PPLNS · SOLO |
+| [SealNet](https://veinpool.fr/en/coin/slnt) · SLNT | KawPow | PPLNS · SOLO |
+| [Tari C29](https://veinpool.fr/en/coin/xtmc) · XTM | Cuckaroo29 | PPLNS · SOLO |
 | [Ycash](https://veinpool.fr/en/coin/yec) · YEC | Equihash 192,7 | PPLNS · SOLO |
 | [Zero](https://veinpool.fr/en/coin/zer) · ZER | Equihash 192,7 | PPLNS · SOLO · Squad |
 
-**GPU + CPU** · 7 coins
+**CPU** · 30 coins
 
 | Coin | Algo | Mode |
 |---|---|---|
+| [CAMO](https://veinpool.fr/en/coin/camo) · CAMO | RandomX | PPLNS · SOLO |
+| [Cascoin](https://veinpool.fr/en/coin/cas) · CAS | MinotaurX | PPLNS · SOLO |
 | [Conceal](https://veinpool.fr/en/coin/ccx) · CCX | CryptoNight-GPU | PPLNS · SOLO |
-| [Dash](https://veinpool.fr/en/coin/dash) · DASH | X11 | PPLNS · SOLO |
-| [Garlicoin](https://veinpool.fr/en/coin/grlc) · GRLC | Allium | PPLNS · SOLO |
-| [Monacoin](https://veinpool.fr/en/coin/mona) · MONA | Lyra2REv2 | PPLNS · SOLO |
+| [FewBit](https://veinpool.fr/en/coin/fbit) · FBIT | GhostRider | PPLNS · SOLO |
+| [FortuneBlock](https://veinpool.fr/en/coin/fbx) · FBX | Mike | PPLNS · SOLO |
+| [Garlicoin](https://veinpool.fr/en/coin/grlc) · GRLC | Allium | PPLNS · SOLO · Squad |
 | [GoByte](https://veinpool.fr/en/coin/gbx) · GBX | NeoScrypt | PPLNS · SOLO |
 | [Groestlcoin](https://veinpool.fr/en/coin/grs) · GRS | Groestl | PPLNS · SOLO |
-| [Phoenixcoin](https://veinpool.fr/en/coin/pxc) · PXC | NeoScrypt | PPLNS · SOLO |
-| [Warthog](https://veinpool.fr/en/coin/wart) · WART | Janushash | SOLO direct |
-| [Xelis](https://veinpool.fr/en/coin/xel) · XEL | XelisHash v3 | PPLNS · SOLO |
-
-**CPU** · 16 coins
-
-| Coin | Algo | Mode |
-|---|---|---|
-| [Cascoin](https://veinpool.fr/en/coin/cas) · CAS | MinotaurX | PPLNS · SOLO |
-| [Feelcoin](https://veinpool.fr/en/coin/feel) · FEEL | RandomX | PPLNS · SOLO · Squad |
-| [Rincoin](https://veinpool.fr/en/coin/rin) · RIN | RinHash | PPLNS · SOLO |
-| [FortuneBlock](https://veinpool.fr/en/coin/fbx) · FBX | Mike | PPLNS · SOLO |
-| [FewBit](https://veinpool.fr/en/coin/fbit) · FBIT | GhostRider | PPLNS · SOLO |
-| [Gemlink](https://veinpool.fr/en/coin/glink) · GLINK | Equihash 144,5 | PPLNS · SOLO |
-| [DigiByte](https://veinpool.fr/en/coin/dgb) · DGB | Scrypt | PPLNS · SOLO |
-| [DigiByte SHA-256](https://veinpool.fr/en/coin/dgbsha) · DGB | SHA-256 | PPLNS · SOLO |
 | [GSP Coin](https://veinpool.fr/en/coin/gspc) · GSPC | GhostRider | PPLNS · SOLO · Squad |
 | [Kylacoin](https://veinpool.fr/en/coin/kcn) · KCN | Flex | PPLNS · SOLO |
-| [Lajkto Coin](https://veinpool.fr/en/coin/lkct) · LKCT | RandomX | SOLO direct |
+| [Lajkto Coin](https://veinpool.fr/en/coin/lkct) · LKCT | RandomX | PPLNS · SOLO |
 | [LuckyPepe](https://veinpool.fr/en/coin/lpepe) · LPEPE | YescryptR32 | PPLNS · SOLO |
-| [Riecoin](https://veinpool.fr/en/coin/ric) · RIC | Stella (prime numbers) | PPLNS |
+| [Opacra](https://veinpool.fr/en/coin/opca) · OPCA | RandomOPCA | SOLO direct |
+| [Phoenixcoin](https://veinpool.fr/en/coin/pxc) · PXC | NeoScrypt | PPLNS · SOLO |
+| [Qwertycoin](https://veinpool.fr/en/coin/qwc) · QWC | RandomX | PPLNS · SOLO |
+| [RCPU](https://veinpool.fr/en/coin/rcpu) · RCPU | RandomX (RCPU) | PPLNS · SOLO |
+| [Riecoin](https://veinpool.fr/en/coin/ric) · RIC | Stella (nombres premiers) | PPLNS |
+| [Rincoin](https://veinpool.fr/en/coin/rin) · RIN | RinHash | PPLNS · SOLO |
+| [Ryo](https://veinpool.fr/en/coin/ryo) · RYO | CryptoNight-GPU | PPLNS · SOLO |
 | [Salvium](https://veinpool.fr/en/coin/sal) · SAL | RandomX | PPLNS · SOLO |
 | [Satoshi Cash](https://veinpool.fr/en/coin/scash) · SCASH | RandomX (SCASH) | PPLNS · SOLO |
 | [Tari](https://veinpool.fr/en/coin/xtm) · XTM | RandomXT | PPLNS · SOLO |
+| [TecnoCoin](https://veinpool.fr/en/coin/tec) · TEC | RandomX | PPLNS · SOLO |
 | [Tidecoin](https://veinpool.fr/en/coin/tdc) · TDC | YespowerTIDE | PPLNS · SOLO |
 | [WAM Coin](https://veinpool.fr/en/coin/wam) · WAM | RandomX | PPLNS |
-| [Yerbas](https://veinpool.fr/en/coin/yerb) · YERB | Ghostrider | PPLNS · SOLO |
+| [Warthog](https://veinpool.fr/en/coin/wart) · WART | Janushash | PPLNS · SOLO |
+| [Xelis](https://veinpool.fr/en/coin/xel) · XEL | XelisHash v3 | PPLNS · SOLO |
+| [Yerbas](https://veinpool.fr/en/coin/yerb) · YERB | Ghostrider | PPLNS · SOLO · Squad |
 | [Zephyr](https://veinpool.fr/en/coin/zeph) · ZEPH | RandomX | PPLNS · SOLO |
 | [Zycord](https://veinpool.fr/en/coin/zcd) · ZCD | RandomX v2 | SOLO direct |
 
-**ASIC** · 7 coins
+**ASIC** · 11 coins
 
 | Coin | Algo | Mode |
 |---|---|---|
 | [Bitcoin](https://veinpool.fr/en/coin/btc) · BTC | SHA-256 | SOLO |
 | [Bitcoin Cash](https://veinpool.fr/en/coin/bch) · BCH | SHA-256 | SOLO |
+| [Dash](https://veinpool.fr/en/coin/dash) · DASH | X11 | PPLNS · SOLO |
+| [DigiByte](https://veinpool.fr/en/coin/dgb) · DGB | Scrypt | PPLNS · SOLO |
+| [DigiByte SHA-256](https://veinpool.fr/en/coin/dgbsha) · DGB | SHA-256 | PPLNS · SOLO |
+| [Dingocoin](https://veinpool.fr/en/coin/dingo) · DINGO | Scrypt | PPLNS · SOLO |
 | [Dogecoin](https://veinpool.fr/en/coin/doge) · DOGE | Scrypt | SOLO |
+| [Litecoin](https://veinpool.fr/en/coin/ltc) · LTC | Scrypt | SOLO |
 | [Luckycoin](https://veinpool.fr/en/coin/lky) · LKY | Scrypt | PPLNS · SOLO |
 | [Pepecoin](https://veinpool.fr/en/coin/pep) · PEP | Scrypt | PPLNS · SOLO |
-| [Dingocoin](https://veinpool.fr/en/coin/dingo) · DINGO | Scrypt | PPLNS · SOLO |
-| [Litecoin](https://veinpool.fr/en/coin/ltc) · LTC | Scrypt | SOLO |
+| [Soqucoin](https://veinpool.fr/en/coin/soq) · SOQ | Scrypt | SOLO direct |
+| [Vexta](https://veinpool.fr/en/coin/vtx) · VTX | SHA-256 | PPLNS · SOLO |
 
 <table>
   <tr>
